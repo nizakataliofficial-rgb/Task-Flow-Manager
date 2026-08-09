@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nizakat Ali | Task Flow Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="./imgs/logo (2).png" alt="Logo">
+        </div>
+        <ul>
+            <li><a href="#"> <span>Nizakat Ali</span> Task Flow Manager</a></li>
+        </ul>
+    </nav>
+
+    <div class="input-container">
+        <input type="text" id="task-input" placeholder="Enter new task..." maxlength="50">
+        <button id="add-btn">Add Task</button>
+    </div>
+
+    <!-- Main Kanban Columns -->
+    <div class="main">
+        <div class="box">
+            <div class="box-header">
+                <h2>To Do</h2>
+                <span class="count" id="todo-count">0</span>
+            </div>
+            <div class="task-container" id="todo-list"></div>
+        </div>
+
+        <div class="box">
+            <div class="box-header">
+                <h2>In Progress</h2>
+                <span class="count" id="progress-count">0</span>
+            </div>
+            <div class="task-container" id="progress-list"></div>
+        </div>
+
+        <div class="box">
+            <div class="box-header">
+                <h2>Completed</h2>
+                <span class="count" id="done-count">0</span>
+            </div>
+            <div class="task-container" id="done-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
